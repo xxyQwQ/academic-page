@@ -7,6 +7,21 @@ author_profile: true
 
 {% include base_path %}
 
+**<font color="#1e4b8d">SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation</font>**<br />
+**Xiangyuan Xue**, Yifan Zhou, Shengji Tang, Zidong Wang, Zeyu Lu, Zhenfei Yin, Wanli Ouyang<br />
+arXiv preprint arXiv:2611.41420<br />
+[[Paper]](https://arxiv.org/abs/2611.41420) [[Code]](https://github.com/xxyQwQ/SuffiCE)<br />
+
+**<font color="#1e4b8d">VUM: Visual Unified Model for Image Generation and Perception</font>**<br />
+Zidong Wang, Yiyuan Zhang, Xiaoyu Yue, **Xiangyuan Xue**, Zhangquan Chen, Manyuan Zhang, Wanli Ouyang<br />
+Conference on Neural Information Processing Systems (**NeurIPS** 2026)<br />
+[[Paper]](https://arxiv.org/abs/2611.40327) [[Code]](https://github.com/WZDTHU/VUM)<br />
+
+**<font color="#1e4b8d">AutoRL: A Multi-Agent System towards Autonomous Reinforcement Learning</font>**<br />
+Simon Tang, Wenjie Shi, Yongjing Yin, Keheng Wang, Jialin Liu, Zheng Zhang, Linvo Lin, **Xiangyuan Xue**, Kan Ren, Jingang Wang, Xunliang Cai<br />
+arXiv preprint arXiv:2611.17790<br />
+[[Paper]](https://arxiv.org/abs/2611.17790)<br />
+
 **<font color="#1e4b8d">SciOrch: Learning to Orchestrate Expert LLMs for Solving Frontier Multimodal Scientific Reasoning Tasks</font>**<br />
 Jingru Guo, **Xiangyuan Xue**, Lian Zhang, Wanghan Xu, Siki Chen, Philip Torr, Wanli Ouyang, Lei Bai, Zhenfei Yin<br />
 Conference on Empirical Methods in Natural Language Processing (**EMNLP** 2026)<br />
